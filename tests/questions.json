@@ -1,0 +1,139 @@
+{
+  "test_questions": [
+    {
+      "id": 1,
+      "question": "What are the basic numeric data types in Python?",
+      "expected_answer": "int, float, and complex"
+    },
+    {
+      "id": 2,
+      "question": "What is the difference between a list and a tuple in Python?",
+      "expected_answer": "Lists are mutable (can be changed), tuples are immutable (cannot be changed)"
+    },
+    {
+      "id": 3,
+      "question": "How do you create an empty dictionary in Python?",
+      "expected_answer": "Using {} or dict()"
+    },
+    {
+      "id": 4,
+      "question": "What is *args used for in Python functions?",
+      "expected_answer": "Accept variable number of positional arguments as a tuple"
+    },
+    {
+      "id": 5,
+      "question": "What is the __init__ method in a Python class?",
+      "expected_answer": "The constructor that initializes new objects, called automatically when creating an instance"
+    },
+    {
+      "id": 6,
+      "question": "How do you handle exceptions in Python?",
+      "expected_answer": "Using try-except blocks"
+    },
+    {
+      "id": 7,
+      "question": "What is a context manager in Python?",
+      "expected_answer": "A way to manage resources using the with statement, implementing __enter__ and __exit__ methods"
+    },
+    {
+      "id": 8,
+      "question": "What is a decorator in Python?",
+      "expected_answer": "A function that modifies the behavior of other functions, using @decorator syntax"
+    },
+    {
+      "id": 9,
+      "question": "What is the difference between a generator and a list comprehension?",
+      "expected_answer": "Generators use parentheses and are memory-efficient (lazy evaluation), list comprehensions use brackets and create the entire list in memory"
+    },
+    {
+      "id": 10,
+      "question": "How do you create a virtual environment in Python?",
+      "expected_answer": "Using python -m venv environment_name"
+    },
+    {
+      "id": 11,
+      "question": "What is the purpose of the @dataclass decorator?",
+      "expected_answer": "To automatically generate __init__, __repr__, and __eq__ methods for classes that primarily store data"
+    },
+    {
+      "id": 12,
+      "question": "What are the Python logging levels from lowest to highest severity?",
+      "expected_answer": "DEBUG, INFO, WARNING, ERROR, CRITICAL"
+    },
+    {
+      "id": 13,
+      "question": "How do you load environment variables from a .env file in Python?",
+      "expected_answer": "Using python-dotenv library with load_dotenv() function"
+    },
+    {
+      "id": 14,
+      "question": "What is FastAPI?",
+      "expected_answer": "A modern, high-performance web framework for building APIs with Python"
+    },
+    {
+      "id": 15,
+      "question": "What is Pydantic used for?",
+      "expected_answer": "Data validation using Python type annotations"
+    },
+    {
+      "id": 16,
+      "question": "What is the walrus operator in Python and what does it do?",
+      "expected_answer": ":= is the assignment expression operator that assigns values to variables as part of an expression"
+    },
+    {
+      "id": 17,
+      "question": "What naming convention should be used for Python constants?",
+      "expected_answer": "UPPER_CASE with underscores"
+    },
+    {
+      "id": 18,
+      "question": "What is the re.findall() function used for?",
+      "expected_answer": "Finding all matches of a pattern in a string"
+    },
+    {
+      "id": 19,
+      "question": "What is async/await used for in Python?",
+      "expected_answer": "Asynchronous programming to run concurrent tasks, especially for I/O-bound operations"
+    },
+    {
+      "id": 20,
+      "question": "What command runs pytest tests?",
+      "expected_answer": "pytest"
+    },
+    {
+      "id": 21,
+      "question": "How do you split a string in Python?",
+      "expected_answer": "Using the split() method"
+    },
+    {
+      "id": 22,
+      "question": "What is the purpose of the __name__ variable?",
+      "expected_answer": "Set to __main__ when script is run directly, or to the module name when imported"
+    },
+    {
+      "id": 23,
+      "question": "How do you raise an exception in Python?",
+      "expected_answer": "Using the raise keyword"
+    },
+    {
+      "id": 24,
+      "question": "What is inheritance in Python OOP?",
+      "expected_answer": "Classes can inherit from other classes to reuse and extend functionality"
+    },
+    {
+      "id": 25,
+      "question": "What is the difference between instance and class attributes?",
+      "expected_answer": "Instance attributes are unique to each object (defined in __init__), class attributes are shared by all instances"
+    },
+    {
+      "id": 26,
+      "question": "How do you read a file in Python?",
+      "expected_answer": "Using open() function with read() or with statement"
+    },
+    {
+      "id": 27,
+      "question": "What does the yield keyword do?",
+      "expected_answer": "Produces a value and pauses the generator function"
+    }
+  ]
+}
